@@ -18,7 +18,7 @@ for(const [key,[tab,title,hint]] of Object.entries(modes)){
  const l=add('ol','');for(const s of (key==='ask'?['English explanations of structure and property relationships','Local inference without external chat services','No access to private records or other sessions']:key==='repeat'?['Check the two attachment sites','Calculate local three-repeat features','Read the estimated properties in their native units']:['Check monomer connectivity and functional groups','Score both properties for each individual pair','Compare estimates with both thresholds before selecting a candidate']))add('li',s,l)
  add('p','Run an analysis to see results here.').className='note'
  }}
-$('nav button').click()
+const pick=Object.keys(modes).indexOf(location.hash.slice(1));$('nav').children[Math.max(0,pick)].click()
 form.onsubmit=async e=>{
  e.preventDefault();const ticket=version;const data={mode}
  for(const x of form.elements)if(x.name&&!x.closest('[hidden]'))data[x.name]=x.value.trim()
@@ -34,7 +34,7 @@ form.onsubmit=async e=>{
  add('p','Showing '+z.rows.length+' ranked pair(s). Thresholds use unrounded predictions.')
  for(const [i,v] of z.rows.entries()){
  const a=add('article','');add('small','PAIR '+(i+1)+'   /   '+(v.meets?'MEETS BOTH TARGETS':'OUTSIDE TARGET'),a)
- add('h3','Tg '+v.tg+' °C    ·    λcutoff '+v.uv+' nm',a);picture(v.image,a);add('code',v.diamine+'  +  '+v.anhydride,a)}
+ add('h3','Tg '+v.tg+' °C    ·    λcutoff '+v.uv+' nm',a);picture(v.image,a);if(v.other)for(const [k,y] of Object.entries(v.other))add('p',k+'  ·  '+y,a);add('code',v.diamine+'  +  '+v.anhydride,a)}
  const save=add('button','Download predictions');save.onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(z.rows.map(({image,...x})=>x),null,2)],{type:'application/json'}));a.download='predictions.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),500)}
  }catch{if(ticket===version)out.textContent='Service unavailable. Please retry shortly.'}finally{$('#submit').disabled=false}
 }

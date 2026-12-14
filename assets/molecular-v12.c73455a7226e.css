@@ -1,0 +1,25 @@
+/* Quiet laboratory palette; animation is contained in a single small canvas. */
+body .main-area{background:radial-gradient(ellipse at 80% 12%,#e4edf9 0,transparent 55%),linear-gradient(145deg,#f9fbff,#eef4fc)!important}
+body .chat-area{position:relative;background:transparent}
+body #welcomeSection{gap:22px!important}
+body .iw-hero{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:12px;min-height:300px;padding:8px 0 14px}
+body .iw-copy>span{font-size:9px;letter-spacing:1.5px;color:#7086a5}
+body .iw-copy h1{font-weight:650;letter-spacing:-1.2px;line-height:1.42;color:#173661}
+body .iw-copy p{color:#6a7e99;line-height:1.95}
+body .iw-hero .ph-molecular{height:auto;max-height:none;aspect-ratio:auto;margin:0;overflow:visible}
+.pm-scene{position:relative;width:100%;isolation:isolate;contain:layout style;min-width:0;pointer-events:none}
+body .iw-hero #polymerScene{display:block;position:relative;inset:auto;width:100%;height:auto;aspect-ratio:16/9;background:transparent;contain:strict}
+.pm-fallback canvas{background:url('/static/brand/kapton-large-v6-poster.png') center/contain no-repeat}
+body .iw-features{gap:12px}
+body .iw-features button{background:#ffffffae!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:1px solid #dce5f1!important;border-radius:15px!important;box-shadow:0 5px 18px #25477404!important;transition:background .2s,border-color .2s!important}
+body .iw-features button:hover{background:#fff!important;border-color:#aabfdc!important}
+body .iw-features button>span{color:#8b9db7;font-size:10px}
+body .iw-features strong{color:#274970;font-size:16px}
+body .iw-features p{color:#7c8da5;font-size:12px;line-height:1.7}
+body .iw-note{color:#97a5b9;font-size:10px}
+@container workbench (max-width:620px){body .iw-hero{grid-template-columns:1fr;gap:24px}body .iw-hero .ph-molecular{width:min(100%,500px)}body .iw-copy h1{font-size:32px}}
+@media(max-width:768px){body .iw-hero{grid-template-columns:1fr;gap:20px;min-height:0}body .iw-hero .ph-molecular{width:100%;height:auto;max-height:none!important}body #welcomeSection{gap:20px!important}}
+@media(prefers-reduced-motion:reduce){body .iw-features button{transition:none!important}}
+
+/* Transparent product stage: no surface, border, glow, or HTML motion controls. */
+.pm-scene{background:transparent!important}.pm-scene::before,.pm-scene::after{content:none!important}body .iw-hero #polymerScene{image-rendering:auto;outline:0}
