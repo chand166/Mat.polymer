@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mat.polymer · Computational polymer design</title><link rel="stylesheet" href="/site.css"><script defer src="/client.js"></script></head>
+<body><header><div class="bar"><strong>Mat<span>.polymer</span></strong><small>RESEARCH EDITION</small><a href="https://github.com/chand166/Mat.polymer" rel="noreferrer">GitHub ↗</a></div></header>
+<main><section class="intro"><div><small>POLYMER INFORMATICS &nbsp; / &nbsp; MODEL WORKSPACE</small><h1>From structure to material choice.</h1><p>Predict a polymer property, compare monomer pairs or generate new candidates under thermal and optical constraints.</p></div>
+<svg viewBox="0 0 350 150" role="img" aria-label="Aromatic diamine schematic"><g fill="none" stroke="currentColor" stroke-width="2.2"><path d="M36 78l24 -42h48l24 42 -24 42H60z M64 43h40 M123 78l-19 35 M64 113L45 78 M132 78l34 -19M185 59l34 19 M219 78l24 -42h48l24 42 -24 42h-48z M247 43h40 M306 78l-19 35 M247 113l-19 -35 M12 78h24M315 78h24"/></g><g fill="#008771" font-size="18" font-family="Arial"><text x="168" y="62">O</text><text x="0" y="83">N</text><text x="337" y="83">N</text></g></svg></section>
+<nav aria-label="Analysis mode"></nav><div class="grid"><form><small id="id"></small><h2 id="title"></h2><p id="hint"></p>
+<div id="inputs"><label>Diamine SMILES<input name="diamine" value="Nc1ccc(Oc2ccc(N)cc2)cc1" maxlength="130"></label><label id="al">Dianhydride SMILES<input name="anhydride" value="O=C1OC(=O)c2cc3c(cc21)C(=O)OC3=O" maxlength="130"></label></div>
+<div id="limits"><label>Minimum T<sub>g</sub> (°C)<input name="tg" type="number" min="100" max="500" value="300"></label><label>Maximum λ<sub>cutoff</sub> (nm)<input name="uv" type="number" min="200" max="600" value="350"></label></div>
+<label id="rep">Repeat-unit SMILES<input name="repeat" value="*CCO*" maxlength="150"></label>
+<label id="ask">Research question<textarea name="question" rows="4" maxlength="400">Why can a high glass transition temperature coexist with a long optical cutoff wavelength?</textarea></label>
+<button id="submit">Run analysis →</button><p class="note">Use non-confidential structures only. Results are computational estimates and require experimental validation.</p></form>
+<section id="results" aria-live="polite"></section></div>
+<footer>Mat.polymer &nbsp; · &nbsp; Inference only &nbsp; / &nbsp; No training downloads &nbsp; / &nbsp; No third-party analytics</footer></main></body></html>
