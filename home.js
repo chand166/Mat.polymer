@@ -97,7 +97,7 @@ function sidebar(){
 }
 function margins(){$('.main-area').style.marginLeft=innerWidth<=768?'0':$('#sidebar').style.display==='none'?'18px':'250px'}
 margins();window.addEventListener('resize',margins);$('#sidebarOverlay').onclick=sidebar
-const act={'newConversation()':reset,'clearChat()':reset,'deleteAllConversations()':reset,'toggleSidebar()':sidebar,'sendMessage()':send,'pxToggle(true)':()=>canvas(true),'pxToggle(false)':()=>canvas(false),'piScreenshot()':()=>canvas(true,'ocr'),"piStart('predict')":()=>models('pair'),"piStart('design')":()=>models('generate'),"wsView('knowledge')":()=>analyse('pdf'),"toggleLang()":()=>{show('English edition');node('p','The research interface is available in English.')},'pxSmilesToStructure()':()=>structure($('#pxSmilesInput').value.trim()),'pxConvert()':()=>structure($('#pxSource').value.trim()),'pxRecognize()':async()=>{const s=$('#pxOcrStatus');s.textContent='Recognising…';try{const z=await upload($('#pxFile').files[0],'structure',1);$('#pxSmilesInput').value=z.smiles;s.textContent=z.smiles;await structure(z.smiles)}catch(e){s.textContent=e.message}}}
+const act={'newConversation()':reset,'clearChat()':reset,'deleteAllConversations()':reset,'toggleSidebar()':sidebar,'sendMessage()':send,'pxToggle(true)':()=>canvas(true),'pxToggle(false)':()=>canvas(false),'piScreenshot()':()=>canvas(true,'ocr'),"piStart('predict')":()=>models('pair'),"piStart('design')":()=>models('generate'),"wsView('knowledge')":()=>analyse('pdf'),"toggleLang()":()=>{show('English edition');node('p','The research interface is available in English.')},'pxSmilesToStructure()':()=>structure($('#pxSmilesInput').value.trim()),'pxConvert()':async()=>{let el=$('#pxCodeStatus');try{const z=await call({mode:'convert',source:$('#pxSource').value,domain:$('#pxDomain').value,format:$('#pxFormat').value,repeat:Number($('#pxRepeat').value)||100});el.textContent=z.smiles+' · '+z.formula+' · Round trip verified\n'+z.molecode}catch{el.textContent='Check the structure, repeat units and unresolved groups.'}},'pxRecognize()':async()=>{const s=$('#pxOcrStatus');s.textContent='Recognising…';try{const z=await upload($('#pxFile').files[0],'structure',1);$('#pxSmilesInput').value=z.smiles;s.textContent=z.smiles;await structure(z.smiles)}catch(e){s.textContent=e.message}}}
 for(const b of document.querySelectorAll('button[data-act]')){
  const v=b.dataset.act
  b.onclick=act[v]||(()=>{if(b.dataset.pxTab)canvas(true,b.dataset.pxTab)
@@ -116,3 +116,11 @@ $('#pxFile').onchange=()=>{const file=$('#pxFile').files[0];if(file){$('#pxRecog
 document.addEventListener('paste',e=>{if(e.clipboardData.files.length&&e.clipboardData.files[0].type.startsWith('image/')){canvas(true,'ocr');$('#pxFile').files=e.clipboardData.files;$('#pxFile').onchange()}})
 for(const b of document.querySelectorAll('button'))if(!b.onclick&&!b.closest('#lab'))b.onclick=b.textContent.includes('Simulation')?()=>models('repeat'):warn
 window.PolymerScene?.mount($('#polymerSceneHost'),{isVisible:()=>!document.hidden,language:()=>'en'})
+
+$('#fileUpload').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return
+ if(file.type==='application/pdf'){analyse('pdf');const dt=new DataTransfer();dt.items.add(file);$('#panel input[type=file]').files=dt.files;return}
+ if(file.type.startsWith('image/')){canvas(true,'ocr');$('#pxFile').files=e.target.files;$('#pxFile').onchange();return}warn()
+}
+$('#folderUpload').onchange=()=>{warn();$('#folderUpload').value=''}
+const sim=$('[data-dynamics-link]');if(sim)sim.onclick=()=>models('repeat')
