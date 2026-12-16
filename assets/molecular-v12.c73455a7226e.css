@@ -1,4 +1,4 @@
-/* Quiet laboratory palette; animation is contained in a single small canvas. */
+
 body .main-area{background:radial-gradient(ellipse at 80% 12%,#e4edf9 0,transparent 55%),linear-gradient(145deg,#f9fbff,#eef4fc)!important}
 body .chat-area{position:relative;background:transparent}
 body #welcomeSection{gap:22px!important}
@@ -21,5 +21,5 @@ body .iw-note{color:#97a5b9;font-size:10px}
 @media(max-width:768px){body .iw-hero{grid-template-columns:1fr;gap:20px;min-height:0}body .iw-hero .ph-molecular{width:100%;height:auto;max-height:none!important}body #welcomeSection{gap:20px!important}}
 @media(prefers-reduced-motion:reduce){body .iw-features button{transition:none!important}}
 
-/* Transparent product stage: no surface, border, glow, or HTML motion controls. */
+
 .pm-scene{background:transparent!important}.pm-scene::before,.pm-scene::after{content:none!important}body .iw-hero #polymerScene{image-rendering:auto;outline:0}

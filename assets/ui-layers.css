@@ -1,4 +1,4 @@
-/* Shared overlay vocabulary. Scoped to registered surfaces; page layouts keep their theme. */
+
 :root{--ul-accent:#245de8;--ul-ink:#173354;--ul-muted:#64758d;--ul-surface:#fff;--ul-edge:#d7e3f3;--ul-shade:rgba(13,29,56,.28);--ul-shadow:0 24px 80px #132e5733,0 3px 12px #132e5714;--ul-ease:cubic-bezier(.2,.8,.2,1)}
 body[data-layer-theme=dark]{--ul-accent:#8cbcff;--ul-ink:#e6edf8;--ul-muted:#a9b9cc;--ul-surface:#182330;--ul-edge:#34465c;--ul-shade:rgba(3,10,19,.48);--ul-shadow:0 24px 80px #0007}
 .ul-tooltip{position:fixed;z-index:2147483000;box-sizing:border-box;max-width:min(310px,calc(100vw - 24px));padding:10px 13px;border:1px solid #ffffff20;border-radius:10px;background:#172b46;color:#fff;font:500 13px/1.6 system-ui,sans-serif;box-shadow:0 8px 24px #102b4933;pointer-events:none;overflow-wrap:anywhere;animation:ul-pop .12s ease-out}

@@ -1,5 +1,5 @@
 window.PIMolecularGraph={"atoms":[{"x":-1,"y":1.2246467991473532e-16,"z":0,"el":"C","born":0,"parent":0},{"x":-0.5000000000000004,"y":-0.8660254037844385,"z":0,"el":"C","born":2.16,"parent":0},{"x":0.49999999999999933,"y":-0.866025403784439,"z":0,"el":"C","born":2.52,"parent":1},{"x":1,"y":-2.4492935982947064e-16,"z":0,"el":"C","born":2.88,"parent":2},{"x":0.5000000000000006,"y":0.8660254037844384,"z":0,"el":"C","born":3.24,"parent":3},{"x":-0.5000000000000008,"y":0.8660254037844383,"z":0,"el":"C","born":3.5999999999999996,"parent":4},{"x":1.8,"y":0,"z":0,"el":"O","born":6.2,"parent":3},{"x":2.6,"y":1.2246467991473532e-16,"z":0,"el":"C","born":6.7,"parent":6},{"x":3.0999999999999996,"y":-0.8660254037844385,"z":0,"el":"C","born":6.83,"parent":7},{"x":4.1,"y":-0.866025403784439,"z":0,"el":"C","born":6.96,"parent":8},{"x":4.6,"y":-2.4492935982947064e-16,"z":0,"el":"C","born":7.09,"parent":9},{"x":4.1000000000000005,"y":0.8660254037844384,"z":0,"el":"C","born":7.220000000000001,"parent":10},{"x":3.099999999999999,"y":0.8660254037844383,"z":0,"el":"C","born":7.3500000000000005,"parent":11},{"x":-1.85,"y":0,"z":0,"el":"N","born":8.5,"parent":0},{"x":5.45,"y":0,"z":0,"el":"N","born":9,"parent":10},{"x":-0.8500000000000008,"y":-1.4722431864335452,"z":0,"el":"H","born":2.56,"parent":1},{"x":0.8499999999999989,"y":-1.4722431864335463,"z":0,"el":"H","born":2.92,"parent":2},{"x":0.850000000000001,"y":1.4722431864335452,"z":0,"el":"H","born":3.64,"parent":4},{"x":-0.8500000000000013,"y":1.472243186433545,"z":0,"el":"H","born":3.9999999999999996,"parent":5},{"x":2.749999999999999,"y":-1.4722431864335452,"z":0,"el":"H","born":7.23,"parent":8},{"x":4.449999999999999,"y":-1.4722431864335463,"z":0,"el":"H","born":7.36,"parent":9},{"x":4.450000000000001,"y":1.4722431864335452,"z":0,"el":"H","born":7.620000000000001,"parent":11},{"x":2.7499999999999987,"y":1.472243186433545,"z":0,"el":"H","born":7.750000000000001,"parent":12},{"x":-2.33,"y":0.58,"z":0,"el":"H","born":9,"parent":13},{"x":-2.33,"y":-0.58,"z":0,"el":"H","born":9.2,"parent":13},{"x":5.93,"y":0.58,"z":0,"el":"H","born":9.4,"parent":14,"until":10.7},{"x":5.93,"y":-0.58,"z":0,"el":"H","born":9.6,"parent":14,"until":10.7},{"x":-1.7,"y":1.2246467991473532e-16,"z":0,"el":"H","born":4.3,"parent":0,"until":8.4},{"x":1.7,"y":-2.4492935982947064e-16,"z":0,"el":"H","born":4.3,"parent":3,"until":6.1},{"x":11.11,"y":1.2246467991473532e-16,"z":0,"el":"C","born":11.9,"parent":0},{"x":11.61,"y":-0.8660254037844385,"z":0,"el":"C","born":12.030000000000001,"parent":29},{"x":12.61,"y":-0.866025403784439,"z":0,"el":"C","born":12.16,"parent":30},{"x":13.11,"y":-2.4492935982947064e-16,"z":0,"el":"C","born":12.290000000000001,"parent":31},{"x":12.61,"y":0.8660254037844384,"z":0,"el":"C","born":12.42,"parent":32},{"x":11.61,"y":0.8660254037844383,"z":0,"el":"C","born":12.55,"parent":33},{"x":13.91,"y":0,"z":0,"el":"O","born":12.8,"parent":32},{"x":14.709999999999999,"y":1.2246467991473532e-16,"z":0,"el":"C","born":12.9,"parent":35},{"x":15.209999999999999,"y":-0.8660254037844385,"z":0,"el":"C","born":13.030000000000001,"parent":36},{"x":16.209999999999997,"y":-0.866025403784439,"z":0,"el":"C","born":13.16,"parent":37},{"x":16.71,"y":-2.4492935982947064e-16,"z":0,"el":"C","born":13.290000000000001,"parent":38},{"x":16.21,"y":0.8660254037844384,"z":0,"el":"C","born":13.42,"parent":39},{"x":15.209999999999999,"y":0.8660254037844383,"z":0,"el":"C","born":13.55,"parent":40},{"x":10.26,"y":0,"z":0,"el":"N","born":11.700000000000001,"parent":29},{"x":17.56,"y":0,"z":0,"el":"N","born":13.9,"parent":39},{"x":11.26,"y":-1.4722431864335452,"z":0,"el":"H","born":12.430000000000001,"parent":30},{"x":12.959999999999999,"y":-1.4722431864335463,"z":0,"el":"H","born":12.56,"parent":31},{"x":12.959999999999999,"y":1.4722431864335452,"z":0,"el":"H","born":12.82,"parent":33},{"x":11.259999999999998,"y":1.472243186433545,"z":0,"el":"H","born":12.950000000000001,"parent":34},{"x":14.86,"y":-1.4722431864335452,"z":0,"el":"H","born":13.430000000000001,"parent":37},{"x":16.559999999999995,"y":-1.4722431864335463,"z":0,"el":"H","born":13.56,"parent":38},{"x":16.560000000000002,"y":1.4722431864335452,"z":0,"el":"H","born":13.82,"parent":40},{"x":14.86,"y":1.472243186433545,"z":0,"el":"H","born":13.950000000000001,"parent":41},{"x":23.22,"y":1.2246467991473532e-16,"z":0,"el":"C","born":14.9,"parent":0},{"x":23.72,"y":-0.8660254037844385,"z":0,"el":"C","born":15.030000000000001,"parent":52},{"x":24.72,"y":-0.866025403784439,"z":0,"el":"C","born":15.16,"parent":53},{"x":25.22,"y":-2.4492935982947064e-16,"z":0,"el":"C","born":15.290000000000001,"parent":54},{"x":24.72,"y":0.8660254037844384,"z":0,"el":"C","born":15.42,"parent":55},{"x":23.72,"y":0.8660254037844383,"z":0,"el":"C","born":15.55,"parent":56},{"x":26.02,"y":0,"z":0,"el":"O","born":15.8,"parent":55},{"x":26.82,"y":1.2246467991473532e-16,"z":0,"el":"C","born":15.9,"parent":58},{"x":27.32,"y":-0.8660254037844385,"z":0,"el":"C","born":16.03,"parent":59},{"x":28.32,"y":-0.866025403784439,"z":0,"el":"C","born":16.16,"parent":60},{"x":28.82,"y":-2.4492935982947064e-16,"z":0,"el":"C","born":16.29,"parent":61},{"x":28.32,"y":0.8660254037844384,"z":0,"el":"C","born":16.42,"parent":62},{"x":27.32,"y":0.8660254037844383,"z":0,"el":"C","born":16.55,"parent":63},{"x":22.369999999999997,"y":0,"z":0,"el":"N","born":14.700000000000001,"parent":52},{"x":29.669999999999998,"y":0,"z":0,"el":"N","born":16.9,"parent":62},{"x":23.369999999999997,"y":-1.4722431864335452,"z":0,"el":"H","born":15.430000000000001,"parent":53},{"x":25.069999999999997,"y":-1.4722431864335463,"z":0,"el":"H","born":15.56,"parent":54},{"x":25.07,"y":1.4722431864335452,"z":0,"el":"H","born":15.82,"parent":56},{"x":23.369999999999997,"y":1.472243186433545,"z":0,"el":"H","born":15.950000000000001,"parent":57},{"x":26.97,"y":-1.4722431864335452,"z":0,"el":"H","born":16.43,"parent":60},{"x":28.669999999999998,"y":-1.4722431864335463,"z":0,"el":"H","born":16.56,"parent":61},{"x":28.67,"y":1.4722431864335452,"z":0,"el":"H","born":16.82,"parent":63},{"x":26.97,"y":1.472243186433545,"z":0,"el":"H","born":16.95,"parent":64},{"x":30.15,"y":0.58,"z":0,"el":"H","born":17.3,"parent":66},{"x":30.15,"y":-0.58,"z":0,"el":"H","born":17.5,"parent":66},{"x":8.72102540378444,"y":0.49999999999999994,"z":0,"el":"C","born":11.049999999999999,"parent":14},{"x":7.855,"y":1,"z":0,"el":"C","born":11.149999999999999,"parent":77},{"x":6.988974596215562,"y":0.5000000000000003,"z":0,"el":"C","born":11.249999999999998,"parent":78},{"x":6.988974596215561,"y":-0.4999999999999997,"z":0,"el":"C","born":11.35,"parent":79},{"x":7.855,"y":-1,"z":0,"el":"C","born":11.45,"parent":80},{"x":8.72102540378444,"y":-0.49999999999999967,"z":0,"el":"C","born":11.549999999999999,"parent":81},{"x":6.038,"y":0.809,"z":0,"el":"C","born":10.7,"parent":14},{"x":5.755000000000001,"y":1.76,"z":0,"el":"O","born":11,"parent":83},{"x":6.038,"y":-0.809,"z":0,"el":"C","born":10.85,"parent":14},{"x":5.755000000000001,"y":-1.76,"z":0,"el":"O","born":11.15,"parent":85},{"x":9.672,"y":0.809,"z":0,"el":"C","born":11.799999999999999,"parent":42},{"x":9.955,"y":1.76,"z":0,"el":"O","born":12.1,"parent":87},{"x":9.672,"y":-0.809,"z":0,"el":"C","born":11.95,"parent":42},{"x":9.955,"y":-1.76,"z":0,"el":"O","born":12.25,"parent":89},{"x":7.855,"y":1.7,"z":0,"el":"H","born":11.799999999999999,"parent":78},{"x":7.855,"y":-1.7,"z":0,"el":"H","born":11.899999999999999,"parent":81},{"x":20.831025403784437,"y":0.49999999999999994,"z":0,"el":"C","born":14.049999999999999,"parent":43},{"x":19.965,"y":1,"z":0,"el":"C","born":14.149999999999999,"parent":93},{"x":19.098974596215562,"y":0.5000000000000003,"z":0,"el":"C","born":14.249999999999998,"parent":94},{"x":19.098974596215562,"y":-0.4999999999999997,"z":0,"el":"C","born":14.35,"parent":95},{"x":19.965,"y":-1,"z":0,"el":"C","born":14.45,"parent":96},{"x":20.831025403784437,"y":-0.49999999999999967,"z":0,"el":"C","born":14.549999999999999,"parent":97},{"x":18.148,"y":0.809,"z":0,"el":"C","born":13.7,"parent":43},{"x":17.865,"y":1.76,"z":0,"el":"O","born":14,"parent":99},{"x":18.148,"y":-0.809,"z":0,"el":"C","born":13.85,"parent":43},{"x":17.865,"y":-1.76,"z":0,"el":"O","born":14.15,"parent":101},{"x":21.782,"y":0.809,"z":0,"el":"C","born":14.799999999999999,"parent":65},{"x":22.065,"y":1.76,"z":0,"el":"O","born":15.1,"parent":103},{"x":21.782,"y":-0.809,"z":0,"el":"C","born":14.95,"parent":65},{"x":22.065,"y":-1.76,"z":0,"el":"O","born":15.25,"parent":105},{"x":19.965,"y":1.7,"z":0,"el":"H","born":14.799999999999999,"parent":94},{"x":19.965,"y":-1.7,"z":0,"el":"H","born":14.899999999999999,"parent":97}],"bonds":[{"a":0,"b":1,"born":2.16,"double":true},{"a":1,"b":2,"born":2.52,"double":false},{"a":2,"b":3,"born":2.88,"double":true},{"a":3,"b":4,"born":3.24,"double":false},{"a":4,"b":5,"born":3.5999999999999996,"double":true},{"a":5,"b":0,"born":4.1,"double":false},{"a":3,"b":6,"born":6.2,"double":false},{"a":7,"b":8,"born":6.83,"double":true},{"a":8,"b":9,"born":6.96,"double":false},{"a":9,"b":10,"born":7.09,"double":true},{"a":10,"b":11,"born":7.220000000000001,"double":false},{"a":11,"b":12,"born":7.3500000000000005,"double":true},{"a":12,"b":7,"born":7.5,"double":false},{"a":6,"b":7,"born":6.7,"double":false},{"a":0,"b":13,"born":8.5,"double":false},{"a":10,"b":14,"born":9,"double":false},{"a":1,"b":15,"born":2.56,"double":false},{"a":2,"b":16,"born":2.92,"double":false},{"a":4,"b":17,"born":3.64,"double":false},{"a":5,"b":18,"born":3.9999999999999996,"double":false},{"a":8,"b":19,"born":7.23,"double":false},{"a":9,"b":20,"born":7.36,"double":false},{"a":11,"b":21,"born":7.620000000000001,"double":false},{"a":12,"b":22,"born":7.750000000000001,"double":false},{"a":13,"b":23,"born":9,"double":false},{"a":13,"b":24,"born":9.2,"double":false},{"a":14,"b":25,"born":9.4,"double":false},{"a":14,"b":26,"born":9.6,"double":false},{"a":0,"b":27,"born":4.3,"double":false},{"a":3,"b":28,"born":4.3,"double":false},{"a":29,"b":30,"born":12.030000000000001,"double":true},{"a":30,"b":31,"born":12.16,"double":false},{"a":31,"b":32,"born":12.290000000000001,"double":true},{"a":32,"b":33,"born":12.42,"double":false},{"a":33,"b":34,"born":12.55,"double":true},{"a":34,"b":29,"born":12.700000000000001,"double":false},{"a":32,"b":35,"born":12.8,"double":false},{"a":36,"b":37,"born":13.030000000000001,"double":true},{"a":37,"b":38,"born":13.16,"double":false},{"a":38,"b":39,"born":13.290000000000001,"double":true},{"a":39,"b":40,"born":13.42,"double":false},{"a":40,"b":41,"born":13.55,"double":true},{"a":41,"b":36,"born":13.700000000000001,"double":false},{"a":35,"b":36,"born":12.9,"double":false},{"a":29,"b":42,"born":11.700000000000001,"double":false},{"a":39,"b":43,"born":13.9,"double":false},{"a":30,"b":44,"born":12.430000000000001,"double":false},{"a":31,"b":45,"born":12.56,"double":false},{"a":33,"b":46,"born":12.82,"double":false},{"a":34,"b":47,"born":12.950000000000001,"double":false},{"a":37,"b":48,"born":13.430000000000001,"double":false},{"a":38,"b":49,"born":13.56,"double":false},{"a":40,"b":50,"born":13.82,"double":false},{"a":41,"b":51,"born":13.950000000000001,"double":false},{"a":52,"b":53,"born":15.030000000000001,"double":true},{"a":53,"b":54,"born":15.16,"double":false},{"a":54,"b":55,"born":15.290000000000001,"double":true},{"a":55,"b":56,"born":15.42,"double":false},{"a":56,"b":57,"born":15.55,"double":true},{"a":57,"b":52,"born":15.700000000000001,"double":false},{"a":55,"b":58,"born":15.8,"double":false},{"a":59,"b":60,"born":16.03,"double":true},{"a":60,"b":61,"born":16.16,"double":false},{"a":61,"b":62,"born":16.29,"double":true},{"a":62,"b":63,"born":16.42,"double":false},{"a":63,"b":64,"born":16.55,"double":true},{"a":64,"b":59,"born":16.7,"double":false},{"a":58,"b":59,"born":15.9,"double":false},{"a":52,"b":65,"born":14.700000000000001,"double":false},{"a":62,"b":66,"born":16.9,"double":false},{"a":53,"b":67,"born":15.430000000000001,"double":false},{"a":54,"b":68,"born":15.56,"double":false},{"a":56,"b":69,"born":15.82,"double":false},{"a":57,"b":70,"born":15.950000000000001,"double":false},{"a":60,"b":71,"born":16.43,"double":false},{"a":61,"b":72,"born":16.56,"double":false},{"a":63,"b":73,"born":16.82,"double":false},{"a":64,"b":74,"born":16.95,"double":false},{"a":66,"b":75,"born":17.3,"double":false},{"a":66,"b":76,"born":17.5,"double":false},{"a":77,"b":78,"born":11.149999999999999,"double":true},{"a":78,"b":79,"born":11.249999999999998,"double":false},{"a":79,"b":80,"born":11.35,"double":true},{"a":80,"b":81,"born":11.45,"double":false},{"a":81,"b":82,"born":11.549999999999999,"double":true},{"a":82,"b":77,"born":11.7,"double":false},{"a":14,"b":83,"born":10.7,"double":false},{"a":83,"b":79,"born":11.249999999999998,"double":false},{"a":83,"b":84,"born":11,"double":true},{"a":14,"b":85,"born":10.85,"double":false},{"a":85,"b":80,"born":11.35,"double":false},{"a":85,"b":86,"born":11.15,"double":true},{"a":42,"b":87,"born":11.799999999999999,"double":false},{"a":87,"b":77,"born":11.799999999999999,"double":false},{"a":87,"b":88,"born":12.1,"double":true},{"a":42,"b":89,"born":11.95,"double":false},{"a":89,"b":82,"born":11.95,"double":false},{"a":89,"b":90,"born":12.25,"double":true},{"a":78,"b":91,"born":11.799999999999999,"double":false},{"a":81,"b":92,"born":11.899999999999999,"double":false},{"a":93,"b":94,"born":14.149999999999999,"double":true},{"a":94,"b":95,"born":14.249999999999998,"double":false},{"a":95,"b":96,"born":14.35,"double":true},{"a":96,"b":97,"born":14.45,"double":false},{"a":97,"b":98,"born":14.549999999999999,"double":true},{"a":98,"b":93,"born":14.7,"double":false},{"a":43,"b":99,"born":13.7,"double":false},{"a":99,"b":95,"born":14.249999999999998,"double":false},{"a":99,"b":100,"born":14,"double":true},{"a":43,"b":101,"born":13.85,"double":false},{"a":101,"b":96,"born":14.35,"double":false},{"a":101,"b":102,"born":14.15,"double":true},{"a":65,"b":103,"born":14.799999999999999,"double":false},{"a":103,"b":93,"born":14.799999999999999,"double":false},{"a":103,"b":104,"born":15.1,"double":true},{"a":65,"b":105,"born":14.95,"double":false},{"a":105,"b":98,"born":14.95,"double":false},{"a":105,"b":106,"born":15.25,"double":true},{"a":94,"b":107,"born":14.799999999999999,"double":false},{"a":97,"b":108,"born":14.899999999999999,"double":false}]};
-/* Mat.polymer — continuous, time-based molecular assembly. No video decoder or WebGL. */
+
 (() => {
   'use strict';
   const clamp = v => Math.max(0, Math.min(1, v));
@@ -8,15 +8,15 @@ window.PIMolecularGraph={"atoms":[{"x":-1,"y":1.2246467991473532e-16,"z":0,"el":
   const mix = (a, b, t) => a + (b - a) * t;
   const TAU = Math.PI * 2;
   const DURATION = 64;
-  // One continuous material lifecycle. Spectra are illustrative, not measured data.
+
   const graphTime = time => Math.min(19, time * 19 / 25);
   const peaks = [[.12,.28,.023],[.29,.48,.019],[.42,.78,.014],[.47,.64,.013],[.64,.52,.021],[.78,.37,.024],[.88,.2,.016]];
   const spectralValue = u => peaks.reduce((sum,[x,h,w]) => sum + h * Math.exp(-.5 * ((u-x)/w)**2), .04 + .018*Math.sin(u*19));
-  // Three illustrative curves: FT-IR (imide bands), 1H NMR (aromatic protons) and TGA/DTG.
+
   const gauss = (u, c, w, h) => h * Math.exp(-.5 * ((u - c) / w) ** 2);
   const irCurve = u => .05 + gauss(u,.612,.010,.92) + gauss(u,.640,.011,.74) + gauss(u,.694,.012,.34) + gauss(u,.732,.010,.62) + gauss(u,.911,.009,.50) + gauss(u,.40,.05,.10);
   const nmrCurve = u => .03 + gauss(u,.205,.008,.92) + gauss(u,.246,.009,.56) + gauss(u,.286,.009,.70) + gauss(u,.62,.008,.10);
-  const tgaCurve = u => 1 - .90/(1 + Math.exp(-(u-.69)/.062)); // TGA weight loss: Z-shaped, 100% -> ~10%
+  const tgaCurve = u => 1 - .90/(1 + Math.exp(-(u-.69)/.062));  
   const curveSet = [irCurve, nmrCurve, tgaCurve];
   const curveColor = ['#165DFF', '#FF7D00', '#00B42A'];
   const marks = [
@@ -37,10 +37,10 @@ window.PIMolecularGraph={"atoms":[{"x":-1,"y":1.2246467991473532e-16,"z":0,"el":
     c.arcTo(x, y, x + w, y, r);
     c.closePath();
   }
-  // Atoms are painted as live vector gradients, never as pre-rendered bitmaps:
-  // a bitmap sprite would be resampled to a different size every frame and its
-  // silhouette/highlight would alias. Vector fills are anti-aliased at the
-  // device pixel grid, so edges stay razor sharp at any size.
+
+
+
+
   function drawAtom(g, x, y, r, colors) {
     const grd = g.createRadialGradient(x - r * .357, y - r * .5, Math.max(.6, r * .045), x - r * .014, y + r * .015, r);
     [0, .24, .58, .86, 1].forEach((offset, i) => grd.addColorStop(offset, colors[i]));
@@ -95,7 +95,7 @@ window.PIMolecularGraph={"atoms":[{"x":-1,"y":1.2246467991473532e-16,"z":0,"el":
         scale = mix(scale, 16.7, ramp(g, 9.8, 17));
         const curl = ramp(g, 16, 18.5);
         scale = mix(scale, 20.2, curl) * (1 + .018 * Math.sin(phase));
-        // Front-facing throughout: a gentle ±0.30 rad (17°) nod up and down, never past the edge.
+
         const pitch = mix(-.02 + .30*Math.sin(TAU*time/18), -.20 + .05*Math.sin(phase), ramp(time,40,46));
         const yaw = -.14 + .11*Math.cos(TAU*time/21);
         const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
@@ -124,7 +124,7 @@ window.PIMolecularGraph={"atoms":[{"x":-1,"y":1.2246467991473532e-16,"z":0,"el":
           p.a = alpha * moleculeAlpha;
           const parent = graph.atoms[atom.parent];
           const arrival = ease(alpha);
-          // New atoms approach their own bonding site; the established framework stays continuous.
+
           const x0 = mix(atom.x + (atom.x - parent.x) * .32, atom.x, arrival) - cameraX;
           const y0 = mix(atom.y + (atom.y - parent.y) * .32, atom.y, arrival);
           const arc = x0 / 13.5;
@@ -171,7 +171,7 @@ window.PIMolecularGraph={"atoms":[{"x":-1,"y":1.2246467991473532e-16,"z":0,"el":
             }
           }
         }
-        // The sheet has no backing plane or glow. Only the amber polymer surface is drawn.
+
         if (filmAlpha>.001) {
           const kx=ratio*width/640, ky=ratio*height/360;
           const fw=Math.round(640*kx), fh=Math.round(360*ky);
@@ -189,7 +189,7 @@ window.PIMolecularGraph={"atoms":[{"x":-1,"y":1.2246467991473532e-16,"z":0,"el":
             filmCtx.fillStyle=filmCtx.strokeStyle=`rgb(${red},${green},${blue})`;
             filmCtx.beginPath();filmCtx.moveTo(a.x,a.y);filmCtx.lineTo(b.x,b.y);filmCtx.lineTo(c.x,c.y);filmCtx.lineTo(d.x,d.y);filmCtx.closePath();filmCtx.fill();filmCtx.stroke();
           }
-          // Hairline edges make the product read as a flexible, very thin film.
+
           for (const edge of [0,meshV]) {
             filmCtx.globalAlpha=.72;filmCtx.strokeStyle=edge===0?'#fff0bd':'#a76b14';filmCtx.lineWidth=1.15;
             filmCtx.beginPath();for(let u=0;u<=meshU;u++){const p=mesh[u*(meshV+1)+edge];if(u===0)filmCtx.moveTo(p.x,p.y);else filmCtx.lineTo(p.x,p.y);}filmCtx.stroke();
@@ -210,8 +210,8 @@ window.PIMolecularGraph={"atoms":[{"x":-1,"y":1.2246467991473532e-16,"z":0,"el":
               const y=mix(base-amp*curve[i]+7*Math.sin(u*24+time*.85)*(1-spread),ox*Math.sin(rotation)+oy*Math.cos(rotation),returning);
               const z=mix(k*14*spread,Math.sin(angle)*orbitRadius*.6,returning);
               project(x,y,z,trace[i]);
-              // Keep the plotted rows level: the molecule's roll/pitch must not shear the data,
-              // otherwise the TGA step gets cancelled by the tilt. 3D only takes over on return.
+
+
               if(returning<.999){trace[i].x=mix(320+x,trace[i].x,returning);trace[i].y=mix(180+y,trace[i].y,returning);}
               if(unfolding<1){filmPoint(u,.5,filmTarget);trace[i].x=mix(filmTarget.x,trace[i].x,unfolding);trace[i].y=mix(filmTarget.y,trace[i].y,unfolding);}
             }
@@ -220,7 +220,7 @@ window.PIMolecularGraph={"atoms":[{"x":-1,"y":1.2246467991473532e-16,"z":0,"el":
             ctx.beginPath();trace.forEach((p,i)=>{if(i===0)ctx.moveTo(p.x,p.y);else ctx.lineTo(p.x,p.y);});ctx.stroke();
             ctx.lineWidth=2;ctx.globalAlpha=spectrumAlpha*mix(.45,1,spread);
             ctx.beginPath();trace.forEach((p,i)=>{if(i===0)ctx.moveTo(p.x,p.y);else ctx.lineTo(p.x,p.y);});ctx.stroke();
-            // Row chrome: quiet baseline, colour-coded name on the left, axis hint on the right.
+
             if(spread>.05) {
               const left=trace[0], right=trace[samples], fade=1-ramp(time,54,57.5);
               ctx.globalAlpha=spectrumAlpha*spread*.20*fade;ctx.lineWidth=1;
@@ -228,7 +228,7 @@ window.PIMolecularGraph={"atoms":[{"x":-1,"y":1.2246467991473532e-16,"z":0,"el":
               ctx.globalAlpha=spectrumAlpha*spread*fade;
             }
           }
-          // A sweeping scan that labels the bands as it passes them.
+
           if(analysis>.001) {
             const head=spectra[0][Math.round(scan*samples)],foot=spectra[2][Math.round(scan*samples)];
             ctx.globalAlpha=analysis*.30;ctx.strokeStyle='#558cbb';ctx.lineWidth=1;ctx.setLineDash([4,5]);
@@ -239,7 +239,7 @@ window.PIMolecularGraph={"atoms":[{"x":-1,"y":1.2246467991473532e-16,"z":0,"el":
             for(const m of marks) {
               const on=analysis*ramp(scan,m.u-.02,m.u+.03);if(on<.01)continue;
               const pt=spectra[m.k][Math.round(m.u*samples)],colour=curveColor[m.k];
-              // A pip on the apex plus one short tick. Nothing written, so nothing can collide.
+
               ctx.globalAlpha=on*.85;ctx.strokeStyle=colour;ctx.lineWidth=1.1;
               ctx.beginPath();ctx.moveTo(pt.x,pt.y-4.5);ctx.lineTo(pt.x,pt.y-14);ctx.stroke();
               ctx.beginPath();ctx.moveTo(pt.x-3,pt.y-14);ctx.lineTo(pt.x+3,pt.y-14);ctx.stroke();
@@ -250,7 +250,7 @@ window.PIMolecularGraph={"atoms":[{"x":-1,"y":1.2246467991473532e-16,"z":0,"el":
             }
           }
         }
-        // The spectral paths become atomic orbits; the final carbon exactly matches frame zero.
+
         const rebirth=ramp(time,56,60);
         if(rebirth>0) {
           const radius=mix(3,44.8,ramp(time,57,64))*160/140;
@@ -259,7 +259,7 @@ window.PIMolecularGraph={"atoms":[{"x":-1,"y":1.2246467991473532e-16,"z":0,"el":
         }
 
         ctx.globalAlpha = 1;
-        // Low-cost diagnostics, updated at most once a second; no per-frame DOM writes.
+
         frameCosts.push(performance.now() - start); if (frameCosts.length > 180) frameCosts.shift();
         frameCount++;
       }

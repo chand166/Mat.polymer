@@ -1,4 +1,4 @@
-// Synchronous mount contract used by the existing landing-page and language switch.
+
 (()=>{
   const entry=document.currentScript.src,base=new URL('.',entry);
   const engine=import(new URL('./molecular-render-v12.4888cd048f62.js',base).href);
