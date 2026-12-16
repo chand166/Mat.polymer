@@ -14,7 +14,7 @@ English research interface for polymer property prediction and molecular design.
 
 [Research workspace](https://matpoly.szpumic.cn/) · [Client source](https://github.com/chand166/Mat.polymer)
 
-The public domain requires the operator's reverse proxy. This repository contains the browser client and model notes. Inference runs on the operator's server. Opening the HTML alone does not start a prediction service.
+This repository contains the browser client and model notes. Inference runs on the operator's server. Opening the HTML alone does not start a prediction service.
 
 ## Tasks
 
@@ -33,3 +33,6 @@ In the 3RU panel enter `*CCO*` and choose **Run analysis**. The two stars specif
 
 The browser reads only the results of the current request. The research service is capacity limited. Do not use estimates to certify a material or infer synthetic feasibility, originality or experimental performance. Generated structures require expert review. The public release excludes training records, private libraries, fitted weights, inference code, user sessions and server configuration. No third-party key is required by the browser client.
 
+## Paper resources
+
+[Repeat-unit examples and the sampling schedule](paper/README.md) include a local RDKit input check.

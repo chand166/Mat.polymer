@@ -1,0 +1,7 @@
+{
+  "repeat_units": 3,
+  "initial_interval_fs": 50,
+  "sampling_interval_fs": 10,
+  "final_time_fs": 150,
+  "retained_frames": 10
+}
